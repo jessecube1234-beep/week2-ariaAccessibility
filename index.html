@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+
+    <!--Style-->
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <header class="header" role="banner">
+    
+    <!--ARIA label gives a description for screen readers-->
+
+        <h1 aria-label="Welcome to My Registration Form">Welcome to My Registration Form</h1>
+        <p>Here is an example of using ARIA within this registration form.</p>
+        <p>ARIA: Is a set of HTML attributes that allows different assistive technologies, for people with disabilities, to better understand and use web content. </p>
+        <p>Web Accessibility: Ensures that people of all abilities can use digital content.</p>
+    </header>
+
+    <!--role="main" identifies this as the main section for assistive tech-->
+
+    <main role="main">
+        <h2 aria-label="Contact me form">Contact Me Form:</h2>
+
+    <!--role="form" identifies this as a form for assistive tech-->
+
+    <form action="" class="main_form" id="mainForm" role="form">
+
+    <!--First Name-->
+    
+    <div class="main_form_field">
+        <label for="firstname" class="main_form_field_label" id="label-firstname">First Name:</label>
+    
+    <!--aria-labelledby connects the input to the label for assistive tech for each part of the form. i.e. first name, birthday, etc.-->
+
+        <input type="text" id="firstname" class="main_form_field_input" aria-labelledby="label-firstname" aria-required="true" required>
+    </div>
+
+    <!--Last Name-->
+
+    <div class="main_form_field">
+        <label for="lastname" class="main_form_field_label" id="label-lastname">Last Name:</label>
+        <input type="text" id="lastname" class="main_form_field_input" aria-labelledby="label-lastname" aria-required="true" required>
+    </div>
+    
+    <!--Email-->
+
+    <div class="main_form_field">
+        <label for="email" class="main_form_field_label" id="label-email">Email:</label>
+        <input type="email" id="email" class="main_form_field_input" aria-labelledby="label-email" aria-required="true" required>
+    </div>
+
+    <!--Password-->
+
+    <div class="main_form_field">
+        <label for="password" class="main_form_field_label" id="label-password">Password:</label>
+        <input type="password" id="password" class="main_form_field_input" aria-labelledby="label-password" aria-required="true" required>
+    </div>
+
+    <!--Birthdate-->
+
+    <div class="main_form_field">
+        <label for="birthday" class="main_form_field_label" id="label-birthday">Birthdate:</label>
+        <input type="date" id="birthday" class="main_form_field_input" aria-labelledby="label-birthday" aria-required="true" required>
+    </div>
+
+    <!--Interests-->
+
+    <div class="main_form_field">
+        <label for="interests" class="main_form_field_label">Interests:</label>
+            <label for="music"><input type="checkbox" id="music" name="interests" value="music"> Music</label><br>
+            <label for="sports"><input type="checkbox" id="sports" name="interests" value="sports"> Sports</label><br>
+            <label for="reading"><input type="checkbox" id="reading" name="interests" value="reading"> Reading</label><br>
+
+
+    </div>
+    <button type="submit" class="main_form_submit" role="button">Submit</button>
+    </form>
+    </main>
+
+    <!--A link that works like a button for accessibility.-->
+
+    <a href="#" role="button" aria-label="Learn more about accessibility">Learn More</a>
+
+    <div id="output"></div>
+
+    <!--Javascript-->
+
+    <script src="./main.js"></script>
+</body>
+</html>
